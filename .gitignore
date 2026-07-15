@@ -1,0 +1,20 @@
+# Gradle
+.gradle/
+build/
+/captures
+.externalNativeBuild
+.cxx
+
+# Android / local config
+local.properties
+*.iml
+*.keystore
+*.jks
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

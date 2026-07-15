@@ -1,0 +1,288 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@drawable/levels_page">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_vertical"
+        android:layout_marginTop="300dp">
+
+
+        <!-- Level 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/trophy1"
+                android:layout_marginStart="200dp"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/logotest"
+                android:contentDescription="Trophy for Level 1" />
+
+            <Button
+                android:id="@+id/level1Button"
+                android:layout_width="300dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="Level 1"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:background="@drawable/rounded_button" />
+
+        </LinearLayout>
+
+        <!-- Level 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/trophy2"
+                android:layout_marginStart="200dp"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/logotest"
+                android:contentDescription="Trophy for Level 2" />
+
+            <Button
+                android:id="@+id/level2Button"
+                android:layout_width="300dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="Level 2"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:background="@drawable/rounded_button" />
+        </LinearLayout>
+
+        <!-- Level 3 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/trophy3"
+                android:layout_marginStart="200dp"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/logotest"
+                android:contentDescription="Trophy for Level 3" />
+
+            <Button
+                android:id="@+id/level3Button"
+                android:layout_width="300dp"
+                android:layout_height="wrap_content"
+                android:text="Level 3"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/rounded_button" />
+
+        </LinearLayout>
+
+        <!-- Level 4 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/trophy4"
+                android:layout_marginStart="200dp"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/logotest"
+                android:contentDescription="Trophy for Level 4" />
+
+            <Button
+                android:id="@+id/level4Button"
+                android:layout_width="300dp"
+                android:layout_height="wrap_content"
+                android:text="Level 4"
+                android:textSize="18sp"
+                android:background="@drawable/rounded_button"
+                android:textColor="@color/white"
+                android:layout_marginStart="8dp" />
+        </LinearLayout>
+
+        <!-- Level 5 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/trophy5"
+                android:layout_marginStart="200dp"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/logotest"
+                android:contentDescription="Trophy for Level 5" />
+
+            <Button
+                android:id="@+id/level5Button"
+                android:layout_width="300dp"
+                android:layout_height="wrap_content"
+                android:text="Level 5"
+                android:textSize="18sp"
+                android:background="@drawable/rounded_button"
+                android:textColor="@color/white"
+                android:layout_marginStart="8dp" />
+        </LinearLayout>
+
+        <!-- Level 6 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/trophy6"
+                android:layout_marginStart="200dp"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/logotest"
+                android:contentDescription="Trophy for Level 6" />
+
+            <Button
+                android:id="@+id/level6Button"
+                android:layout_width="300dp"
+                android:layout_height="wrap_content"
+                android:text="Level 6"
+                android:textSize="18sp"
+                android:background="@drawable/rounded_button"
+                android:textColor="@color/white"
+                android:layout_marginStart="8dp" />
+        </LinearLayout>
+
+        <!-- Level 7 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/trophy7"
+                android:layout_marginStart="200dp"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/logotest"
+                android:contentDescription="Trophy for Level 7" />
+
+            <Button
+                android:id="@+id/level7Button"
+                android:layout_width="300dp"
+                android:layout_height="wrap_content"
+                android:text="Level 7"
+                android:textSize="18sp"
+                android:background="@drawable/rounded_button"
+                android:textColor="@color/white"
+                android:layout_marginStart="8dp" />
+        </LinearLayout>
+
+        <!-- Level 8 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/trophy8"
+                android:layout_marginStart="200dp"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/logotest"
+                android:contentDescription="Trophy for Level 8" />
+
+            <Button
+                android:id="@+id/level8Button"
+                android:layout_width="300dp"
+                android:layout_height="wrap_content"
+                android:text="Level 8"
+                android:textSize="18sp"
+                android:background="@drawable/rounded_button"
+                android:textColor="@color/white"
+                android:layout_marginStart="8dp" />
+        </LinearLayout>
+
+        <!-- Level 9 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/trophy9"
+                android:layout_marginStart="200dp"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/logotest"
+                android:contentDescription="Trophy for Level 9" />
+
+            <Button
+                android:id="@+id/level9Button"
+                android:layout_width="300dp"
+                android:layout_height="wrap_content"
+                android:text="Level 9"
+                android:textSize="18sp"
+                android:background="@drawable/rounded_button"
+                android:textColor="@color/white"
+                android:layout_marginStart="8dp" />
+        </LinearLayout>
+
+        <!-- Level 10 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/trophy10"
+                android:layout_marginStart="200dp"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/logotest"
+                android:contentDescription="Trophy for Level 10" />
+
+            <Button
+                android:id="@+id/level10Button"
+                android:layout_width="300dp"
+                android:layout_height="wrap_content"
+                android:text="Level 10"
+                android:textSize="18sp"
+                android:background="@drawable/rounded_button"
+                android:textColor="@color/white"
+                android:layout_marginStart="8dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
